@@ -46,7 +46,7 @@ portable-atomic = { version = "1.5", features = ["critical-section"] }
 log = "0.4"
 pio-proc = "0.2"
 pio = "0.2.1"
-rand = { version = "0.8.5", default-features = false }
+rand = { version = "0.9.3", default-features = false }
 picoserve = "0.12.2"
 futures-util = { version = "0.3.31", default-features = false }
 [profile.release]
